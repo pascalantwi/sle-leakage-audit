@@ -53,3 +53,21 @@ The supervisor asked for 2 papers instead of 4. The split is **human capital** a
   Check each journal's scope and formatting.
 - **References:** all were confirmed by web search in this session (authors, title, venue). Full texts were not opened, so check page numbers against the publisher before submission.
 - **Overlap:** the thesis should be cited, or the papers declared as derived from it, according to the university's and journals' rules on publishing from a thesis.
+
+## Round 2: stronger discussions (supervisor/candidate request)
+
+Both Discussion sections were rewritten with subsections and 14 new external references, each confirmed by web search (authors, title, venue):
+
+| Theme | References added |
+|---|---|
+| Direct vs consumption taxes and health financing | Reeves et al. (2015, *Lancet*) |
+| Fungibility of earmarked revenue | Dye & McGuire (1992); Cashin, Sparkes & Bloom (2017, WHO, includes Ghana) |
+| NHIS financial sustainability | Alhassan et al. (2016, *PLoS ONE*) |
+| Tax structure, informality and fiscal capacity | Gordon & Li (2009); Besley & Persson (2014) |
+| Ghana's fiscal contract and tax bargaining | Prichard (2015, CUP); Aboagye & Hillbom (2020, *African Affairs*) |
+| Free secondary education in Ghana | Duflo, Dupas & Kremer (2021, NBER WP) |
+| Consumption-tax incidence and informality | Bachas, Gadenne & Jensen (2024, *RES*) |
+| Inequality data quality, SWIID critique | Atkinson & Brandolini (2001, *JEL*); Jenkins (2015, *JEI*) |
+| Spurious regression, interpolation methods | Granger & Newbold (1974); Chow & Lin (1971) |
+
+Paper 1 now cites 44 references (19 pages) and Paper 2 cites 32 (18 pages). The literature review (Paper 1) and introduction (Paper 2) also cite the new work. Claims were tightened to match what each source says.
