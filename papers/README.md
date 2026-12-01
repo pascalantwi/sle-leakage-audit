@@ -8,7 +8,7 @@
 | `paper2_preview.pdf` | Compiled preview of Paper 2 (16 pages) |
 | `replication/` | Data, code and saved results behind every number in both papers |
 
-Before submitting, replace `[Author name(s)]` and `[Affiliation...]` on the title page of each `main.tex`.
+Authors: John Mensah (corresponding; Department of Accounting Education, USTED, Kumasi) and Eric Effah Sarkodie (USTED, Kumasi).
 
 ## Data (accessed 30 November 2026)
 
